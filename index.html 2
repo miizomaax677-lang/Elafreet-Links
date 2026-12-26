@@ -1,0 +1,490 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b0d">
+<meta name="description" content="العفريت موبايل ستورز - ثقة لا تنتهي. فروعنا وروابط التواصل في مكان واحد.">
+<title>العفريت موبايل ستورز | ثقة لا تنتهي</title>
+
+<style>
+:root{
+--bg:#090b0d;
+--surface:#11161a;
+--surface2:#151d22;
+--line:rgba(255,255,255,.09);
+--green:#9bdd3d;
+--blue:#1685c4;
+--white:#f7f9fa;
+--muted:#9aa5ac
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:
+radial-gradient(ellipse at 50% -15%,rgba(22,133,196,.18),transparent 42%),
+radial-gradient(ellipse at 100% 30%,rgba(155,221,61,.08),transparent 34%),
+var(--bg);
+color:var(--white);
+font-family:Tahoma,Arial,sans-serif
+}
+
+a{color:inherit;text-decoration:none}
+
+.wrap{
+width:min(100% - 32px,760px);
+margin:auto
+}
+
+.topline{
+height:4px;
+background:linear-gradient(90deg,var(--blue),var(--green))
+}
+
+header{
+padding:34px 0 22px;
+text-align:center
+}
+
+.logo-frame{
+width:164px;
+height:164px;
+margin:0 auto 22px;
+border-radius:30px;
+background:#080808;
+border:1px solid rgba(155,221,61,.3);
+box-shadow:0 18px 55px #0009,0 0 0 7px rgba(255,255,255,.025);
+display:grid;
+place-items:center;
+overflow:hidden
+}
+
+.logo-frame img{
+width:100%;
+height:100%;
+object-fit:contain
+}
+
+.eyebrow{
+color:var(--green);
+font-size:12px;
+letter-spacing:2px;
+font-weight:bold;
+margin:0 0 10px
+}
+
+h1{
+font-size:clamp(28px,7vw,42px);
+margin:0;
+font-weight:900;
+letter-spacing:-1px
+}
+
+.tagline{
+color:#d6dde1;
+font-size:16px;
+margin:10px 0 0
+}
+
+.intro{
+max-width:520px;
+margin:16px auto 0;
+color:var(--muted);
+font-size:14px;
+line-height:1.9
+}
+
+.hero-actions{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+margin-top:22px
+}
+
+.btn{
+min-height:48px;
+padding:0 18px;
+border-radius:12px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+font-weight:bold;
+font-size:14px;
+border:1px solid var(--line);
+background:linear-gradient(145deg,#1a2329,#11171b);
+transition:.18s
+}
+
+.btn:hover{
+transform:translateY(-2px);
+border-color:#ffffff35
+}
+
+.btn-main{
+background:linear-gradient(110deg,#8fcf35,#b0e85b);
+color:#10150b;
+border:0;
+box-shadow:0 8px 24px #91d33b25
+}
+
+.btn-blue{
+border-color:#167ab1;
+color:#e8f6ff;
+background:linear-gradient(145deg,#123149,#101a22)
+}
+
+section{margin-top:30px}
+
+.section-head{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin:0 2px 13px
+}
+
+.section-head h2{
+font-size:17px;
+margin:0;
+font-weight:800
+}
+
+.section-head span{
+font-size:11px;
+color:var(--muted)
+}
+
+.social-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px
+}
+
+.social{
+min-height:96px;
+border:1px solid var(--line);
+border-radius:16px;
+background:linear-gradient(145deg,rgba(25,34,39,.96),rgba(14,18,21,.96));
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:9px;
+position:relative;
+overflow:hidden
+}
+
+.social:before{
+content:"";
+position:absolute;
+inset:0 0 auto;
+height:2px;
+background:linear-gradient(90deg,var(--blue),var(--green));
+opacity:.9
+}
+
+.social .symbol{
+font-size:25px;
+font-weight:900;
+color:var(--green)
+}
+
+.social strong{font-size:13px}
+
+.branch-list{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px
+}
+
+.branch{
+padding:15px;
+border:1px solid var(--line);
+border-radius:15px;
+background:linear-gradient(145deg,#171f24,#101518);
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:10px;
+min-height:76px
+}
+
+.branch:last-child{grid-column:1/-1}
+
+.branch .place{
+display:flex;
+align-items:center;
+gap:10px
+}
+
+.pin{
+width:35px;
+height:35px;
+flex:none;
+border-radius:11px;
+background:#24321a;
+color:var(--green);
+display:grid;
+place-items:center;
+font-size:17px
+}
+
+.branch b{font-size:14px}
+
+.branch small{
+display:block;
+color:var(--muted);
+font-size:11px;
+margin-top:5px
+}
+
+.arrow{
+color:var(--green);
+font-size:20px
+}
+
+.contact-list{
+display:grid;
+gap:10px
+}
+
+.contact{
+border:1px solid var(--line);
+border-radius:15px;
+background:#12191d;
+padding:12px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:10px;
+flex-wrap:wrap
+}
+
+.number{
+font-size:15px;
+font-weight:bold;
+direction:ltr
+}
+
+.contact-actions{display:flex;gap:7px}
+
+.contact-actions .btn{
+min-height:39px;
+padding:0 12px;
+font-size:12px;
+border-radius:10px
+}
+
+footer{
+margin-top:32px;
+padding:20px 0 30px;
+border-top:1px solid var(--line);
+text-align:center;
+color:var(--muted);
+font-size:12px;
+line-height:1.9
+}
+
+footer b{color:var(--green)}
+
+@media(max-width:460px){
+.social-grid{
+grid-template-columns:repeat(2,1fr);
+gap:8px
+}
+
+.social{min-height:86px}
+
+.branch-list{gap:8px}
+
+.branch{padding:12px}
+
+.contact{align-items:flex-start}
+
+.contact-actions{width:100%}
+
+.contact-actions .btn{flex:1}
+}
+</style>
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<main class="wrap">
+
+<header>
+
+<div class="logo-frame">
+<img src="assets/logo.jpg" alt="شعار العفريت موبايل ستورز">
+</div>
+
+<p class="eyebrow">ELAFREET MOBILE STORES</p>
+
+<h1>العفريت موبايل ستورز</h1>
+
+<p class="tagline">ثقة لا تنتهي</p>
+
+<p class="intro">
+كل فروعنا وطرق التواصل معانا في مكان واحد.
+<br>
+اختار الخدمة اللي محتاجها ووصل لنا بسهولة.
+</p>
+
+<div class="hero-actions">
+
+<a class="btn btn-main" href="#branches">
+اعرف أقرب فرع <span>←</span>
+</a>
+
+<a class="btn btn-blue" href="#contact">
+تواصل معانا <span>↗</span>
+</a>
+
+</div>
+</header>
+
+<section>
+
+<div class="section-head">
+<h2>تابع العفريت</h2>
+<span>قنواتنا الرسمية</span>
+</div>
+
+<div class="social-grid">
+
+<a class="social" href="https://www.facebook.com/share/151h9aWKLAx/" target="_blank" rel="noopener">
+<span class="symbol">f</span>
+<strong>فيسبوك</strong>
+</a>
+
+<a class="social" href="https://www.tiktok.com/@elafreet_mobile_store?_r=1&_t=ZS-9CVUxOAD3GZ" target="_blank" rel="noopener">
+<span class="symbol">♪</span>
+<strong>تيك توك</strong>
+</a>
+
+<a class="social" href="https://www.instagram.com/elafreetmobile?gwpx=MXJ6dXoxcWNlbDMybg==" target="_blank" rel="noopener">
+<span class="symbol">◎</span>
+<strong>إنستجرام</strong>
+</a>
+
+<a class="social" href="https://www.linkedin.com/company/elafreat-stors/" target="_blank" rel="noopener">
+<span class="symbol">in</span>
+<strong>LinkedIn</strong>
+</a>
+
+</div>
+</section>
+
+<section id="branches">
+
+<div class="section-head">
+<h2>فروعنا</h2>
+<span>اضغط على الفرع لفتح الموقع</span>
+</div>
+
+<div class="branch-list">
+
+<a class="branch" href="https://maps.app.goo.gl/WikW5612HQAiQdhE7?g_st=aw" target="_blank" rel="noopener">
+<span class="place">
+<span class="pin">⌖</span>
+<span>
+<b>فرع فيصل</b>
+<small>عرض الموقع على الخريطة</small>
+</span>
+</span>
+<span class="arrow">↗</span>
+</a>
+
+<a class="branch" href="https://maps.app.goo.gl/KgPJ77socBtjZDL59?g_st=aw" target="_blank" rel="noopener">
+<span class="place">
+<span class="pin">⌖</span>
+<span>
+<b>فرع إمبابة</b>
+<small>عرض الموقع على الخريطة</small>
+</span>
+</span>
+<span class="arrow">↗</span>
+</a>
+
+<a class="branch" href="https://goo.gl/maps/rwnsGnM84McYcGs97?g_st=aw" target="_blank" rel="noopener">
+<span class="place">
+<span class="pin">⌖</span>
+<span>
+<b>فرع السودان</b>
+<small>عرض الموقع على الخريطة</small>
+</span>
+</span>
+<span class="arrow">↗</span>
+</a>
+
+<a class="branch" href="https://maps.app.goo.gl/CZXsa9LPNQwnG9D28?g_st=aw" target="_blank" rel="noopener">
+<span class="place">
+<span class="pin">⌖</span>
+<span>
+<b>فرع الدقي</b>
+<small>عرض الموقع على الخريطة</small>
+</span>
+</span>
+<span class="arrow">↗</span>
+</a>
+
+<a class="branch" href="https://maps.app.goo.gl/dYNhD1EmiMhN7WfX8?g_st=aw" target="_blank" rel="noopener">
+<span class="place">
+<span class="pin">⌖</span>
+<span>
+<b>فرع بولاق</b>
+<small>عرض الموقع على الخريطة</small>
+</span>
+</span>
+<span class="arrow">↗</span>
+</a>
+
+</div>
+</section>
+
+<section id="contact">
+
+<div class="section-head">
+<h2>اتصل بنا</h2>
+<span>مكالمات وواتساب</span>
+</div>
+
+<div class="contact-list">
+
+<div class="contact">
+<span class="number">01111129774</span>
+
+<span class="contact-actions">
+<a class="btn" href="tel:+201111129774">اتصال</a>
+<a class="btn btn-main" href="https://wa.me/201111129774" target="_blank" rel="noopener">واتساب</a>
+</span>
+</div>
+
+<div class="contact">
+<span class="number">01122116272</span>
+
+<span class="contact-actions">
+<a class="btn" href="tel:+201122116272">اتصال</a>
+<a class="btn btn-main" href="https://wa.me/201122116272" target="_blank" rel="noopener">واتساب</a>
+</span>
+</div>
+
+</div>
+</section>
+
+<footer>
+<b>العفريت موبايل ستورز</b>
+<br>
+ثقة لا تنتهي · جميع الحقوق محفوظة
+</footer>
+
+</main>
+</body>
+</html>
